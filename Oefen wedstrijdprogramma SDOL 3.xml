@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<XML-File>
+	<Titel>
+		<Datum>Zaterdag 22 november</Datum>
+	</Titel>
+	<Ondertitel>
+		<Programma>Programma voetbal</Programma>
+	</Ondertitel>
+	<Sport>
+		<Voetbal>Voetbal</Voetbal>
+	</Sport>
+	<Omkleden>
+		<Kleedkamer>Kleedkamer</Kleedkamer>
+	</Omkleden>
+	<row>
+		<Time>08:30</Time>
+		<Teama>Sportclub Deventer JO12-1</Teama>
+		<Teamb>SDOL JO12-1</Teamb>
+		<Thuis>1</Thuis>
+		<Uit>2</Uit>
+		<Veld>3</Veld>
+	</row>
+	<row>
+		<Time>0.375</Time>
+		<Teama>SDOL JO8-2</Teama>
+		<Teamb>SVVN JO8-3</Teamb>
+		<Thuis>1</Thuis>
+		<Uit>2</Uit>
+		<Veld>3</Veld>
+	</row>
+	<row>
+		<Time>0.375</Time>
+		<Teama>SDOL JO10-2</Teama>
+		<Teamb>De Zweef JO10-5</Teamb>
+		<Thuis>1</Thuis>
+		<Uit>2</Uit>
+		<Veld>3</Veld>
+	</row>
+	<row>
+		<Time>0.375</Time>
+		<Teama>SVVN JO8-1</Teama>
+		<Teamb>SDOL JO8-1</Teamb>
+		<Thuis>1</Thuis>
+		<Uit>2</Uit>
+		<Veld>3</Veld>
+	</row>
+	<row>
+		<Time>0.375</Time>
+		<Teama>SDOL JO7</Teama>
+		<Teamb>Hulzense Boys JO11-1JM</Teamb>
+		<Thuis>1</Thuis>
+		<Uit>2</Uit>
+		<Veld>3</Veld>
+	</row>
+	<row>
+		<Time>0.395833333333333</Time>
+		<Teama>SDOL JO11-1</Teama>
+		<Teamb>SDOL JO10-1</Teamb>
+		<Thuis>1</Thuis>
+		<Uit>2</Uit>
+		<Veld>3</Veld>
+	</row>
+	<row>
+		<Time>0.458333333333333</Time>
+		<Teama>DOS ’37 JO15-2</Teama>
+		<Teamb>ST: Marienheem/SDOL JO15-1</Teamb>
+		<Thuis>1</Thuis>
+		<Uit>2</Uit>
+		<Veld>3</Veld>
+	</row>
+	<row>
+		<Time>0.5</Time>
+		<Teama>SDOL JO14-1</Teama>
+		<Teamb>Almelo JO14-1</Teamb>
+		<Thuis>1</Thuis>
+		<Uit>2</Uit>
+		<Veld>3</Veld>
+	</row>
+	<row>
+		<Time>0.614583333333333</Time>
+		<Teama>Lemelerveld JO17-2</Teama>
+		<Teamb>ST: Marienheem/SDOL JO17-1</Teamb>
+		<Thuis>1</Thuis>
+		<Uit>2</Uit>
+		<Veld>3</Veld>
+	</row>
+	<row>
+		<Time>0.614583333333333</Time>
+		<Teama>ST: Marienheem</Teama>
+		<Teamb>JCLE JO19-1</Teamb>
+		<Thuis>1</Thuis>
+		<Uit>2</Uit>
+		<Veld>3</Veld>
+	</row>
+</XML-File>
